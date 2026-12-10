@@ -18,7 +18,7 @@ Pictures behind the Photo Mode / Cinematic Mode menu windows, BPEM to move and z
 
 Get **Wallpaper Add-On Manager v53.zip** from [Releases](../../releases). Unzip it anywhere and keep the `payload` folder next to `Wallpaper Add-On Manager.exe`.
 
-The add-on itself is on the Steam Workshop (link: STEAM_WORKSHOP_LINK_HERE).
+The add-on itself is on the Steam Workshop: [Wallpaper Add-On (PM&CM)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854121158).
 
 ## About the pictures
 
@@ -44,11 +44,11 @@ Start a map, type `sv_cheats 1` in the console, then Esc > the mod's pause-menu 
 
 ## The family
 
-| Mod | App |
-|---|---|
-| Photo Mode (Standalone) | none needed |
-| Cinematic Mode (Standalone) | Cinematic Mode Manager |
-| Wallpaper Add-On (PM&CM) | Wallpaper Add-On Manager (optional) |
-| All In One Mod Menu | All In One Mod Menu Manager |
+| Mod | App | Links |
+|---|---|---|
+| Photo Mode (Standalone) | none needed | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854117899) · [GitHub](https://github.com/syctics/L4D2-Photo-Mode) |
+| Cinematic Mode (Standalone) | Cinematic Mode Manager | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854120139) · [GitHub](https://github.com/syctics/L4D2-Cinematic-Mode-Manager) |
+| Wallpaper Add-On (PM&CM) | Wallpaper Add-On Manager (optional) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854121158) · [GitHub](https://github.com/syctics/L4D2-Wallpaper-Add-On-Manager) |
+| All In One Mod Menu | All In One Mod Menu Manager | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854122300) · [GitHub](https://github.com/syctics/L4D2-All-In-One-Mod-Menu-Manager) |
 
 Fan-made and free. Left 4 Dead 2 belongs to Valve; this project is not affiliated with Valve.
