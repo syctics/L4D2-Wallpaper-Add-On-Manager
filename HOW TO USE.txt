@@ -1,0 +1,45 @@
+WALLPAPER ADD-ON (PM&CM)  -  HOW TO USE   (v53)
+============================================================
+For Left 4 Dead 2 on your own PC only: single player / a local game you host, with sv_cheats 1.
+NOT for official servers, VAC-secured servers or other people's servers.
+
+WALLPAPER ADD-ON (HUD tab > "Window pictures")
+  Needs Photo Mode or Cinematic Mode (Workshop or app) - this is an add-on for them.
+
+  Left window / Right window:  pick a picture for each window (36 built in, plus your own).
+                               "Same as left" uses one picture for both.
+  Tab bar:                     a picture behind the tab bar at the top too (Off to start).
+  Turn / flip:                 under each picture: turn it right, left or upside down, or mirror it.
+  Picture opacity / brightness: how strong the picture is, so the text stays readable.
+  BPEM - Background Picture Editing Mode:
+                               arrows move the picture inside the window you are in, PgUp / PgDn or
+                               the mouse wheel zoom, TAB = the other window.
+                               ENTER or BACKSPACE: done (the places are saved).
+                               Pictures always fill their whole window: you can zoom in and move
+                               them, but never past their own edge (that used to smear the picture).
+  Mouse drags pictures:        On: in BPEM, hold left click inside a window and drag its picture.
+                               Off (normal): the mouse only moves / resizes windows - the window
+                               edges and corners always resize, even with it On.
+  Center pictures:             puts the pictures back in the middle.
+
+TEXT BOLDEN (HUD tab > "Menu text")
+  Bold menu text in any colour, so the menus stay readable on top of busy pictures.
+  Pick it in game, then close the game and open the Wallpaper Add-On app once (or use its Start
+  button): the app makes the bold menu file. It shows the next time the game starts.
+  (A game can't change its own menu font while running - that's why the app does this part.)
+
+YOUR OWN PICTURES (Wallpaper Add-On app or All In One app)
+  "Add pictures..." (files: jpg, png, bmp, gif, webp...), "Add from web" (an image address),
+  rename / reorder / remove. Then "Put my pictures in the game" (or Start, or just close the app).
+  Pictures are upscaled to 1024 x 1024 with a sharp filter; for the best result use pictures that
+  are at least 1024 pixels wide. New pictures show the next time the game starts.
+  "Fit to 640 x 480 (4:3)": cuts every picture - the built-in ones too - to 4:3 from its middle
+  and makes it 640 x 480, the shape of the menu windows, so it fills them without zooming in
+  (not stretched). Untick it to get the full pictures back.
+
+TROUBLESHOOTING
+  - Nothing happens on F4 / no button in the pause menu: type sv_cheats 1 in the console; make sure
+    the add-on is ticked in the main menu's Add-ons list.
+  - Another mod that changes the pause menu can hide the button - F4 still works.
+  - Pictures show as plain white: the Wallpaper Add-On has to be above Photo Mode / Cinematic Mode in
+    the add-on list. Run the Wallpaper Add-On app once (it fixes the order), or use All In One.
