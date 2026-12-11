@@ -1,4 +1,4 @@
-WALLPAPER ADD-ON (PM&CM)  -  HOW TO USE   (v54)
+WALLPAPER ADD-ON (PM&CM)  -  HOW TO USE   (v55)
 ============================================================
 For Left 4 Dead 2 on your own PC only: single player / a local game you host, with sv_cheats 1.
 NOT for official servers, VAC-secured servers or other people's servers.
