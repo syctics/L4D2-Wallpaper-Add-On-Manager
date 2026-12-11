@@ -16,7 +16,7 @@ Pictures behind the Photo Mode / Cinematic Mode menu windows, BPEM to move and z
 
 ## Download
 
-Get **Wallpaper Add-On Manager v53.zip** from [Releases](../../releases). Unzip it anywhere and keep the `payload` folder next to `Wallpaper Add-On Manager.exe`.
+Get **Wallpaper Add-On Manager v54.zip** from [Releases](../../releases). Unzip it anywhere and keep the `payload` folder next to `Wallpaper Add-On Manager.exe`.
 
 The add-on itself is on the Steam Workshop: [Wallpaper Add-On (PM&CM)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854121158).
 
